@@ -1,0 +1,25 @@
+{
+  "repo": {
+    "identity": {
+      "owner": "marius-patrik",
+      "repo": "mcplex",
+      "display_name": "mcplex",
+      "project_title": "mcplex",
+      "default_branch": "main",
+      "development_branch": "main"
+    },
+    "upstream": {
+      "repo": "marius-patrik/DarkFactory",
+      "ref": "5a8689105998a4c8224067e299bf029139d4bd38"
+    },
+    "board": {
+      "global": "Global",
+      "boards": [
+        "Global",
+        "mcplex"
+      ]
+    }
+  },
+  "docs": {},
+  "providers": {}
+}
