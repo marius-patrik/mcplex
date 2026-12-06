@@ -1,0 +1,46 @@
+[package]
+name = "mcplex"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Universal agent-native workspace OS — unified client binary"
+
+[[bin]]
+name = "mcplex"
+path = "src/main.rs"
+
+[lib]
+name = "mcplex"
+path = "src/lib.rs"
+
+[features]
+default = ["embedded-db"]
+embedded-db = ["dep:postgresql_embedded"]
+gui = ["dep:rune", "dep:rune-kit"]
+
+[dependencies]
+tokio.workspace = true
+tokio-stream.workspace = true
+futures.workspace = true
+async-trait.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+clap.workspace = true
+json-patch.workspace = true
+blake3.workspace = true
+schemars.workspace = true
+rmcp.workspace = true
+sqlx.workspace = true
+postgresql_embedded = { workspace = true, optional = true }
+rune = { git = "https://github.com/anomalyco/rune", rev = "3845da27466cc649437e1543cb51b8ec115df99c", optional = true }
+rune-kit = { git = "https://github.com/anomalyco/rune", rev = "3845da27466cc649437e1543cb51b8ec115df99c", optional = true }
+
+[dev-dependencies]
+tempfile = "3"

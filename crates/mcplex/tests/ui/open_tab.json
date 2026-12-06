@@ -1,0 +1,5 @@
+[
+  {"t": 0.05, "type": "key", "name": "k", "cmd": true},
+  {"t": 0.30, "type": "type", "text": "/servers", "every": 0.01},
+  {"t": 0.60, "type": "key", "name": "Enter"}
+]

@@ -1,0 +1,24 @@
+[package]
+name = "mcp-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Generative UI MCP server (ui://surface/<id>)"
+
+[[bin]]
+name = "mcp-ui"
+path = "src/main.rs"
+
+[dependencies]
+tokio.workspace = true
+tokio-stream.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+rmcp.workspace = true
+json-patch.workspace = true
+uuid.workspace = true
+schemars.workspace = true

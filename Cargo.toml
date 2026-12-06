@@ -1,0 +1,69 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/mcplex",
+    "servers/mcp-gateway",
+    "servers/mcp-ui",
+    "servers/mcp-harness",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.94"
+license = "MIT"
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+tokio-stream = "0.1"
+futures = "0.3"
+async-trait = "0.1"
+async-stream = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1", features = ["v4", "v7", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = "2"
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+clap = { version = "4", features = ["derive", "env"] }
+json-patch = "5"
+blake3 = "1"
+schemars = "1"
+rmcp = { version = "3", default-features = false, features = [
+    "client",
+    "server",
+    "macros",
+    "schemars",
+    "transport-io",
+    "transport-child-process",
+] }
+sqlx = { version = "0.9", default-features = false, features = [
+    "runtime-tokio",
+    "tls-rustls-ring",
+    "postgres",
+    "uuid",
+    "chrono",
+    "json",
+    "migrate",
+    "macros",
+] }
+postgresql_embedded = { version = "0.22", default-features = false, features = [
+    "tokio",
+    "theseus",
+] }
+axum = "0.8"
+reqwest = { version = "0.12", features = ["json", "stream"] }
+rhai = "1"
+
+[patch.crates-io]
+winit = { git = "https://github.com/anomalyco/rune", rev = "3845da27466cc649437e1543cb51b8ec115df99c" }
+sctk-adwaita = { git = "https://github.com/anomalyco/rune", rev = "3845da27466cc649437e1543cb51b8ec115df99c" }
+parley_engine = { git = "https://github.com/anomalyco/rune", rev = "3845da27466cc649437e1543cb51b8ec115df99c" }
+wgpu-hal = { git = "https://github.com/anomalyco/rune", rev = "3845da27466cc649437e1543cb51b8ec115df99c" }
+naga = { git = "https://github.com/anomalyco/rune", rev = "3845da27466cc649437e1543cb51b8ec115df99c" }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

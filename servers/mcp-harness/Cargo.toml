@@ -1,0 +1,34 @@
+[package]
+name = "mcp-harness"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Fractal CTM + A2A agent harness"
+
+[[bin]]
+name = "mcp-harness"
+path = "src/main.rs"
+
+[dependencies]
+tokio.workspace = true
+tokio-stream.workspace = true
+futures.workspace = true
+async-trait.workspace = true
+async-stream.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+rmcp.workspace = true
+sqlx.workspace = true
+json-patch.workspace = true
+blake3.workspace = true
+axum.workspace = true
+rhai.workspace = true
+schemars.workspace = true
+reqwest.workspace = true
+clap.workspace = true

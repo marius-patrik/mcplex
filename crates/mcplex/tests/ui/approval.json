@@ -1,0 +1,10 @@
+[
+  {"t": 0.05, "type": "key", "name": "k", "cmd": true},
+  {"t": 0.25, "type": "type", "text": "write_file", "every": 0.01},
+  {"t": 0.50, "type": "key", "name": "Enter"},
+  {"t": 0.70, "type": "type", "text": "/tmp/out.txt", "every": 0.01},
+  {"t": 0.90, "type": "key", "name": "Enter"},
+  {"t": 1.10, "type": "type", "text": "hello", "every": 0.01},
+  {"t": 1.30, "type": "key", "name": "Enter"},
+  {"t": 1.50, "type": "key", "name": "Enter"}
+]

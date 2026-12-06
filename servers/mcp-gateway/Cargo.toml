@@ -1,0 +1,26 @@
+[package]
+name = "mcp-gateway"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "MCP server wrapping LiteLLM's OpenAI-compatible API"
+
+[[bin]]
+name = "mcp-gateway"
+path = "src/main.rs"
+
+[dependencies]
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+rmcp.workspace = true
+reqwest.workspace = true
+schemars.workspace = true
+clap.workspace = true
+
+[dev-dependencies]
+axum.workspace = true
